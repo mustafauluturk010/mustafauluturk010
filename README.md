@@ -91,16 +91,6 @@ The current **V1** focuses on building the analysis system and applying statisti
 
 ---
 
-## Current Work
-
-### Titan Prediction Engine
-
-A collaborative machine learning project focused on **financial time-series prediction, feature engineering, model validation, and backtesting**.
-
-The project is currently being developed privately with a friend.
-
----
-
 ## Currently
 
 * Studying Statistics at Ankara University
